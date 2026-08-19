@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Swift 构建产物（可重建）
+.build/
+
+# 运行时状态 / 日志（不入库）
+*.log
+*.pid
+.photos_sync_state.json
+.import_state.json
+.batch_fill_progress.jsonl
+.dedupe_plan.json
+
+# 备份文件
+*.bak-*
+
+# 编译产物（源码见 delete_photos.swift）
+delete_photos
